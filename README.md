@@ -37,7 +37,7 @@ objetivo    = Convertir datos en decisiones inteligentes
 modo        = Aprendizaje continuo // nivel: subiendo ▓▓▓▓▓▓▓░░░
 ```
 
-> ⚡ **Ahora mismo:** construyendo APIs REST con Laravel y apps Flutter que las consumen.  
+> ⚡ **Ahora mismo:** en etapa productiva del SENA, construyendo APIs con Laravel y apps Flutter.  
 > 🛰️ **Pregúntame sobre:** PHP · Laravel · Flutter · C# · SQL
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
@@ -71,12 +71,14 @@ modo        = Aprendizaje continuo // nivel: subiendo ▓▓▓▓▓▓▓░�
 
 | 🔻 PROYECTO | 📡 DESCRIPCIÓN | 🧪 STACK |
 |:--|:--|:--|
-| 📇 **API de Contactos** | Login/logout, CRUD de contactos con *soft delete*, perfiles de contacto y usuario | `Laravel` `PHP` `MySQL` |
-| 📱 **Contactos Tester** | App que consume mi API y prueba las APIs de mis compañeros con solo cambiar la URL | `Flutter` `Dart` |
-| ⚡ **Pokédex Flutter** | Login, inicio, agregar pokémon y perfil; arquitectura models / screens / controllers | `Flutter` `Dart` |
-| 🏦 **Banco ADSO** | Sistema bancario: login, cuentas, retiros y transferencias | `PHP` `MySQL` |
+| 📬 **[Mi Gmail](https://github.com/shermansarmiento29-oss/mi-gmail)** `NUEVO` | App Android que prioriza mis correos, junta ofertas de empleo, limpia promociones y organiza Gmail con etiquetas usando la API de Gmail | `Flutter` `Dart` `Gmail API` |
+| 📇 **[ContactoApi](https://github.com/shermansarmiento29-oss/contactoapi2)** | API REST con login por token (Sanctum), CRUD de contactos con *soft delete*, perfiles y pruebas con Pest | `Laravel` `PHP` `MySQL` |
+| 📱 **[Contactos Tester](https://github.com/shermansarmiento29-oss/contactos_tester)** | App que consume mi API y prueba las APIs de mis compañeros con solo cambiar la URL | `Flutter` `Dart` |
+| ✅ **[TaskFlow API](https://github.com/shermansarmiento29-oss/taskflow-api)** | API REST de gestión de tareas | `Laravel` `PHP` |
+| ⚡ **[Pokédex Flutter](https://github.com/shermansarmiento29-oss/pokemon)** | Login, inicio, agregar pokémon y perfil; arquitectura models / screens / controllers | `Flutter` `Dart` |
+| 🏦 **[Banco ADSO](https://github.com/shermansarmiento29-oss/BancoADSO)** | Sistema bancario: login, cuentas, retiros y transferencias | `PHP` `MySQL` |
 | 🥐 **[Belle Croissant Lyonnais](https://github.com/shermansarmiento29-oss/BelleCroissantLyonnais)** | App de escritorio adaptada de un reto tipo WorldSkills | `C#` `WinForms` |
-| 🍬 **Confitería ADSO** | Tienda web de dulces con slider interactivo de productos | `HTML` `CSS` `JS` |
+| 🍬 **[Confitería ADSO](https://github.com/shermansarmiento29-oss/confiteria)** | Tienda web de dulces con carrito, pedidos y slider de productos | `HTML` `CSS` `JS` |
 
 <p align="center">
   <a href="https://github.com/shermansarmiento29-oss?tab=repositories">
@@ -111,6 +113,7 @@ modo        = Aprendizaje continuo // nivel: subiendo ▓▓▓▓▓▓▓░�
 
 <p align="center">
   <a href="https://github.com/shermansarmiento29-oss"><img src="https://img.shields.io/badge/GITHUB-0d0221?style=for-the-badge&logo=github&logoColor=05d9e8"/></a>
+  <a href="mailto:shermansarmiento29@gmail.com"><img src="https://img.shields.io/badge/GMAIL-0d0221?style=for-the-badge&logo=gmail&logoColor=ff2a6d"/></a>
 </p>
 
 <p align="center">
