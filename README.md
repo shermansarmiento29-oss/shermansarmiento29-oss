@@ -30,7 +30,7 @@ base        = SENA // Colombia 🇨🇴
 backend     = Laravel · PHP · C#
 mobile      = Flutter · Dart
 frontend    = HTML · CSS · JavaScript
-datos       = MySQL · Python · Power BI
+datos       = MySQL · Python · Excel · Power BI
 
 [ MISIÓN ]
 objetivo    = Convertir datos en decisiones inteligentes
@@ -44,25 +44,47 @@ modo        = Aprendizaje continuo // nivel: subiendo ▓▓▓▓▓▓▓░�
 
 ## `// 02 ::` ⚙️ ARSENAL TECNOLÓGICO
 
-<p align="center">
+<p align="center"><sub><code>&gt; LENGUAJES_Y_FRAMEWORKS</code></sub><br/>
   <img src="https://img.shields.io/badge/PHP-0d0221?style=for-the-badge&logo=php&logoColor=ff2a6d"/>
   <img src="https://img.shields.io/badge/LARAVEL-0d0221?style=for-the-badge&logo=laravel&logoColor=ff2a6d"/>
   <img src="https://img.shields.io/badge/FLUTTER-0d0221?style=for-the-badge&logo=flutter&logoColor=05d9e8"/>
   <img src="https://img.shields.io/badge/DART-0d0221?style=for-the-badge&logo=dart&logoColor=05d9e8"/>
-  <img src="https://img.shields.io/badge/C%23-0d0221?style=for-the-badge&logo=csharp&logoColor=ff2a6d"/>
+  <img src="https://img.shields.io/badge/C%23-0d0221?style=for-the-badge&logo=dotnet&logoColor=ff2a6d"/>
   <img src="https://img.shields.io/badge/.NET-0d0221?style=for-the-badge&logo=dotnet&logoColor=05d9e8"/>
   <img src="https://img.shields.io/badge/PYTHON-0d0221?style=for-the-badge&logo=python&logoColor=f9f002"/>
-  <br/>
   <img src="https://img.shields.io/badge/JAVASCRIPT-0d0221?style=for-the-badge&logo=javascript&logoColor=f9f002"/>
   <img src="https://img.shields.io/badge/HTML5-0d0221?style=for-the-badge&logo=html5&logoColor=ff2a6d"/>
-  <img src="https://img.shields.io/badge/CSS3-0d0221?style=for-the-badge&logo=css3&logoColor=05d9e8"/>
+  <img src="https://img.shields.io/badge/CSS3-0d0221?style=for-the-badge&logo=css&logoColor=05d9e8"/>
+</p>
+
+<p align="center"><sub><code>&gt; BASES_DE_DATOS</code></sub><br/>
   <img src="https://img.shields.io/badge/MYSQL-0d0221?style=for-the-badge&logo=mysql&logoColor=05d9e8"/>
-  <img src="https://img.shields.io/badge/POWER_BI-0d0221?style=for-the-badge&logo=powerbi&logoColor=f9f002"/>
-  <br/>
+  <img src="https://img.shields.io/badge/MARIADB-0d0221?style=for-the-badge&logo=mariadb&logoColor=05d9e8"/>
+  <img src="https://img.shields.io/badge/SQLITE-0d0221?style=for-the-badge&logo=sqlite&logoColor=05d9e8"/>
+  <img src="https://img.shields.io/badge/PHPMYADMIN-0d0221?style=for-the-badge&logo=phpmyadmin&logoColor=f9f002"/>
+  <img src="https://img.shields.io/badge/XAMPP-0d0221?style=for-the-badge&logo=xampp&logoColor=ff2a6d"/>
+</p>
+
+<p align="center"><sub><code>&gt; HERRAMIENTAS_DE_DESARROLLO</code></sub><br/>
   <img src="https://img.shields.io/badge/GIT-0d0221?style=for-the-badge&logo=git&logoColor=ff2a6d"/>
-  <img src="https://img.shields.io/badge/VS_CODE-0d0221?style=for-the-badge&logo=visualstudiocode&logoColor=05d9e8"/>
+  <img src="https://img.shields.io/badge/GITHUB-0d0221?style=for-the-badge&logo=github&logoColor=05d9e8"/>
+  <img src="https://img.shields.io/badge/VS_CODE-0d0221?style=for-the-badge&logo=vscodium&logoColor=05d9e8"/>
+  <img src="https://img.shields.io/badge/🟣_VISUAL_STUDIO-0d0221?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/ANDROID_STUDIO-0d0221?style=for-the-badge&logo=androidstudio&logoColor=39ff14"/>
   <img src="https://img.shields.io/badge/POSTMAN-0d0221?style=for-the-badge&logo=postman&logoColor=ff2a6d"/>
+  <img src="https://img.shields.io/badge/INSOMNIA-0d0221?style=for-the-badge&logo=insomnia&logoColor=ff2a6d"/>
+  <img src="https://img.shields.io/badge/FIGMA-0d0221?style=for-the-badge&logo=figma&logoColor=05d9e8"/>
+</p>
+
+<p align="center"><sub><code>&gt; OFIMÁTICA_Y_ANÁLISIS_DE_DATOS</code></sub><br/>
+  <img src="https://img.shields.io/badge/📗_EXCEL-0d0221?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/📊_POWER_BI-0d0221?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/📘_WORD-0d0221?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/📙_POWERPOINT-0d0221?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/🎨_CANVA-0d0221?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/GOOGLE_SHEETS-0d0221?style=for-the-badge&logo=googlesheets&logoColor=39ff14"/>
+  <img src="https://img.shields.io/badge/GOOGLE_DOCS-0d0221?style=for-the-badge&logo=googledocs&logoColor=05d9e8"/>
+  <img src="https://img.shields.io/badge/GOOGLE_DRIVE-0d0221?style=for-the-badge&logo=googledrive&logoColor=f9f002"/>
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
